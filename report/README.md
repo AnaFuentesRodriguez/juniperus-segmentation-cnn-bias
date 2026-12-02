@@ -1,6 +1,6 @@
 # Report
 
-Master's thesis (Trabajo Fin de Máster) submitted to the Master's in Data Science and Computer Engineering (Máster en Ciencia de Datos e Ingeniería de Computadores), University of Granada, academic year 2025/2026.
+Master's thesis (Trabajo Fin de Máster) submitted to the Master's in Data Science and Computer Engineering (Máster en Ciencia de Datos e Ingeniería de Computadores), University of Granada, academic year 2024/2025.
 
 **Title:** *Segmentación de especies de arbustos polimorfos de alta montaña en imágenes aéreas: explotar los sesgos de las CNNs*
 (English: *Segmentation of polymorphic high-mountain shrub species in aerial imagery: exploiting CNN biases*)
