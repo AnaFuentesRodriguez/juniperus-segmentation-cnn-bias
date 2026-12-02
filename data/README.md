@@ -10,7 +10,7 @@ The dataset is **not stored in this repository**. Download it from its original 
 The dataset has two subsets:
 
 - **PI (Photo Interpretation):** 8,580 *Juniperus* individuals digitised by botanists on satellite imagery. Used for training, validation and internal testing.
-- **FW (Field Work):** shrubs measured in the field with differential GPS. Used for external evaluation.
+- **FW (Field Work):** 1,771 shrubs measured in the field with differential GPS. Used for external evaluation.
 
 Check the licence and terms of use on the Zenodo record before redistributing any part of the data.
 
